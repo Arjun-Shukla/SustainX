@@ -45,7 +45,7 @@ const rightAchievements = [
     },
     {
         title: "National Hackathon IIT BHU",
-        image: "/IIT BHU.jpeg",
+        image: "/IIT BHU new.jpeg",
         description:
             "Top 50 among 1500+ Teams at IIT-BHU (Varanasi)",
     },

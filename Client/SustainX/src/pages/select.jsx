@@ -3,6 +3,7 @@ import { apiUrl } from "../api";
 import { Check, Users, Clock, ArrowRight } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import SustainXLoader from "../components/SustainXLoader";
+import { WHATSAPP_GROUP_INVITE_URL } from "../links";
 
 const teams = [
     "MERN Stack Team",
@@ -24,7 +25,6 @@ const contributionHours = [
     "60+ Hours",
 ];
 
-const whatsappGroupInviteUrl = "https://chat.whatsapp.com/CnCKsQzANBLCpJ2zR9Tspe";
 const teamSelectionSavedKey = "teamSelectionSaved";
 const whatsappInviteOpenedKey = "whatsappInviteOpened";
 
@@ -314,7 +314,7 @@ const TeamSelection = ({ onTeamsSelected = () => {} }) => {
                         {teamsSaved && (
                             <>
                                 <a
-                                    href={whatsappGroupInviteUrl}
+                                    href={WHATSAPP_GROUP_INVITE_URL}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     onClick={() => {

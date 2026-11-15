@@ -1,5 +1,7 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
+import { MessageCircle } from "lucide-react";
+import { WHATSAPP_GROUP_INVITE_URL } from "../links";
 
 const Footer = () => {
   return (
@@ -224,6 +226,40 @@ const Footer = () => {
                 </span>
 
                 sustainx.community@gmail.com
+              </a>
+
+              <a
+                href={WHATSAPP_GROUP_INVITE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="
+                  inline-flex
+                  w-fit
+                  max-w-full
+                  items-center
+                  gap-2
+                  rounded-xl
+                  border border-green-400/40
+                  bg-green-500/10
+                  px-3
+                  py-3
+                  text-xs
+                  font-semibold
+                  text-green-300
+                  transition-colors
+                  duration-300
+                  hover:border-green-400
+                  hover:bg-green-500/20
+                  hover:text-green-200
+                  sm:gap-3
+                  sm:px-4
+                  sm:text-sm
+                "
+              >
+                <MessageCircle size={18} className="shrink-0" aria-hidden="true" />
+                <span className="min-w-0 text-left">
+                  Join SustainX Global WhatsApp Group
+                </span>
               </a>
 
             </div>

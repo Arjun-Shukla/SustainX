@@ -24,12 +24,25 @@ const contributionHours = [
     "60+ Hours",
 ];
 
+const whatsappGroupInviteUrl = "https://chat.whatsapp.com/CnCKsQzANBLCpJ2zR9Tspe";
+const teamSelectionSavedKey = "teamSelectionSaved";
+const whatsappInviteOpenedKey = "whatsappInviteOpened";
+
 const TeamSelection = ({ onTeamsSelected = () => {} }) => {
     const [selectedTeams, setSelectedTeams] = useState([]);
     const [selectedHours, setSelectedHours] = useState("");
     const [submit, setSubmit] = useState(false);
-    const [message, setMessage] = useState("");
-    const [teamsSaved, setTeamsSaved] = useState(false);
+    const [teamsSaved, setTeamsSaved] = useState(
+        () => sessionStorage.getItem(teamSelectionSavedKey) === "true"
+    );
+    const [whatsappInviteOpened, setWhatsappInviteOpened] = useState(
+        () => sessionStorage.getItem(whatsappInviteOpenedKey) === "true"
+    );
+    const [message, setMessage] = useState(() => (
+        sessionStorage.getItem(teamSelectionSavedKey) === "true"
+            ? "Your selections are saved. Open the SustainX Global WhatsApp group invite to continue."
+            : ""
+    ));
 
     const handleTeamSelection = (team) => {
         setSelectedTeams((prev) =>
@@ -89,8 +102,11 @@ const TeamSelection = ({ onTeamsSelected = () => {} }) => {
             const selectedPlan = data.plan || sessionStorage.getItem('selectedPlan');
             sessionStorage.removeItem('selectedPlanId');
             sessionStorage.removeItem('selectedPlan');
+            sessionStorage.removeItem(whatsappInviteOpenedKey);
+            sessionStorage.setItem(teamSelectionSavedKey, "true");
+            setWhatsappInviteOpened(false);
             setTeamsSaved(true);
-            setMessage("Teams selected successfully \n You will be added to the Teams Shortly");
+            setMessage("Your selections are saved. Open the SustainX Global WhatsApp group invite to continue.");
             onTeamsSelected(selectedPlan, data.teamsSelected ?? true);
             window.dispatchEvent(new Event('auth-change'));
 
@@ -295,15 +311,39 @@ const TeamSelection = ({ onTeamsSelected = () => {} }) => {
                         <p id="team-selection-message" className="text-base leading-relaxed text-purple-100 whitespace-pre-line">
                             {message}
                         </p>
+                        {teamsSaved && (
+                            <>
+                                <a
+                                    href={whatsappGroupInviteUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    onClick={() => {
+                                        sessionStorage.setItem(whatsappInviteOpenedKey, "true");
+                                        setWhatsappInviteOpened(true);
+                                    }}
+                                    className="mt-6 inline-flex rounded-xl bg-gradient-to-r from-green-600 to-emerald-500 px-6 py-3 font-semibold text-white transition hover:from-green-500 hover:to-emerald-400"
+                                >
+                                    Join SustainX Global WhatsApp Group
+                                </a>
+                                {!whatsappInviteOpened && (
+                                    <p className="mt-3 text-sm text-gray-400">
+                                        Open the invite above to unlock Go.
+                                    </p>
+                                )}
+                            </>
+                        )}
                         <button
                             type="button"
                             onClick={() => {
+                                sessionStorage.removeItem(teamSelectionSavedKey);
+                                sessionStorage.removeItem(whatsappInviteOpenedKey);
                                 setMessage("");
                                 if (teamsSaved) {
                                     navigate('/');
                                 }
                             }}
-                            className="mt-6 rounded-xl bg-gradient-to-r from-purple-600 to-fuchsia-600 px-8 py-2.5 font-semibold text-white transition hover:from-purple-500 hover:to-fuchsia-500 whitespace-pre-line cursor-pointer"
+                            disabled={teamsSaved && !whatsappInviteOpened}
+                            className="mt-6 rounded-xl bg-gradient-to-r from-purple-600 to-fuchsia-600 px-8 py-2.5 font-semibold text-white transition hover:from-purple-500 hover:to-fuchsia-500 whitespace-pre-line disabled:cursor-not-allowed disabled:opacity-50 cursor-pointer"
                         >
                             Go
                         </button>

@@ -7,8 +7,9 @@ import Header from './components/header'
 import Navbar from './components/Navbar-aside'
 import Hero from './components/hero'
 import Servicebar from './components/service-bar'
+import Announcement from './components/Announcement'
 import NetworkStats from './components/NetworkStats'
-import Achievements from './components/achievements'
+import Achievements from './components/Achievements'
 import Footer from './components/footer'
 import Teams from './pages/teams'
 import Join from './pages/join'
@@ -108,6 +109,8 @@ function AppContent() {
 
               <>
                 <Hero user={user} />
+
+                <Announcement />
 
                 <Servicebar />
 

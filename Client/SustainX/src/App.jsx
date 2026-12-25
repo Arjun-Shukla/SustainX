@@ -9,10 +9,12 @@ import Hero from './components/hero'
 import Servicebar from './components/service-bar'
 import Announcement from './components/Announcement'
 import NetworkStats from './components/NetworkStats'
-import Achievements from './components/Achievements'
+import Achievements from './components/achievements'
 import Footer from './components/footer'
 import Teams from './pages/teams'
-import Join from './pages/join'
+// Plans page is switched off for now
+// import Join from './pages/join'
+import HackUpdates from './pages/hackupdates'
 import Select from './pages/select'
 import Login from './pages/login'
 import Signup from './pages/signup'
@@ -108,7 +110,7 @@ function AppContent() {
             <Route path="/" element={
 
               <>
-                <Hero user={user} />
+                <Hero />
 
                 <Announcement />
 
@@ -123,16 +125,22 @@ function AppContent() {
             } />
             <Route path="/teams" element={<Teams />} />
 
-            <Route path="/join" element={<RequireAuth><Join /></RequireAuth>} />
+            {/* Plans page is switched off for now */}
+            {/* <Route path="/join" element={<RequireAuth><Join /></RequireAuth>} /> */}
+            <Route path="/join" element={<Navigate to="/hackupdate" replace />} />
+
+            <Route path="/hackupdate" element={<HackUpdates user={user} />} />
 
             <Route
               path="/select"
               element={
-                <Select
-                  onTeamsSelected={(plan, teamsSelected) => setUser((currentUser) => (
-                    currentUser ? { ...currentUser, plan, teamsSelected } : currentUser
-                  ))}
-                />
+                <RequireAuth>
+                  <Select
+                    onTeamsSelected={(plan, teamsSelected) => setUser((currentUser) => (
+                      currentUser ? { ...currentUser, plan, teamsSelected } : currentUser
+                    ))}
+                  />
+                </RequireAuth>
               }
             />
 

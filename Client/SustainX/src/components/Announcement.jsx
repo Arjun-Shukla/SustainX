@@ -16,8 +16,8 @@ const announcements = [
         id: 2,
         color: 'yellow',
         tag: 'Update',
-        title: 'Team selection is open',
-        message: 'Pick your team and start building with fellow members.',
+        title: 'Hackathon Update & Team selection is open',
+        message: 'Find Hackathons and Pick your team',
     },
 
     {
@@ -25,7 +25,7 @@ const announcements = [
         color: 'red',
         tag: 'Important',
         title: 'Registration closes soon',
-        message: 'Complete your registration before the deadline.',
+        message: 'Complete your registration before the deadline',
     },
     // {
     //     id: 4,
@@ -43,7 +43,7 @@ const announcements = [
         id: 6,
         color: 'blue',
         tag: 'Event',
-        message: 'Interviews coming Shortly for the Team SustainX',
+        message: 'Interviews coming Shortly for Team SustainX',
     },
 ];
 

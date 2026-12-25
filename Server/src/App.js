@@ -2,7 +2,8 @@ const express = require("express");
 const DBConnect = require("../Config/db");
 const signupRoute = require("../Routes/signup.route");
 const loginRoute = require("../Routes/login.route");
-const SubRoute = require("../Routes/subscription.route");
+// Plans are switched off for now
+// const SubRoute = require("../Routes/subscription.route");
 const SelectRoute = require("../Routes/select.route");
 const UserRoute = require("../Routes/user.route");
 const logOutRoute = require("../Routes/logout.route");
@@ -42,7 +43,7 @@ app.get("/api/health", (req, res) => {
 
 app.use("/api", signupRoute);
 app.use("/api", loginRoute);
-app.use("/api", SubRoute);
+// app.use("/api", SubRoute);
 app.use("/api", SelectRoute);
 app.use("/api", UserRoute);
 app.use("/api", logOutRoute);

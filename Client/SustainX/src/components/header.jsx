@@ -79,19 +79,20 @@ const Header = ({ user, isMobileMenuOpen, onMobileMenuToggle, onUserChange }) =>
         }
     }
 
-    const planTier = user?.plan?.toLowerCase().includes('free')
-        ? 'FREE'
-        : user?.plan?.toLowerCase().includes('plus')
-            ? 'PLUS'
-            : user?.plan?.toLowerCase().includes('pro')
-                ? 'PRO'
-                : null;
-    const planLabel = planTier;
-    const planColors = {
-        FREE: 'border-emerald-400/40 bg-emerald-500/15 text-emerald-300',
-        PLUS: 'border-orange-400/40 bg-orange-500/15 text-orange-300',
-        PRO: 'border-purple-400/40 bg-purple-500/15 text-purple-300',
-    };
+    // Plan badge is switched off while the plans page is off
+    // const planTier = user?.plan?.toLowerCase().includes('free')
+    //     ? 'FREE'
+    //     : user?.plan?.toLowerCase().includes('plus')
+    //         ? 'PLUS'
+    //         : user?.plan?.toLowerCase().includes('pro')
+    //             ? 'PRO'
+    //             : null;
+    // const planLabel = planTier;
+    // const planColors = {
+    //     FREE: 'border-emerald-400/40 bg-emerald-500/15 text-emerald-300',
+    //     PLUS: 'border-orange-400/40 bg-orange-500/15 text-orange-300',
+    //     PRO: 'border-purple-400/40 bg-purple-500/15 text-purple-300',
+    // };
 
 
     return (
@@ -129,6 +130,7 @@ const Header = ({ user, isMobileMenuOpen, onMobileMenuToggle, onUserChange }) =>
                     <div className="flex shrink-0 items-center gap-1 sm:gap-2">
                         {
                             user ? <>
+                                {/* Plan badge is switched off
                                 {planTier && (
                                     <span
                                         title={planLabel}
@@ -137,6 +139,7 @@ const Header = ({ user, isMobileMenuOpen, onMobileMenuToggle, onUserChange }) =>
                                         {planLabel}
                                     </span>
                                 )}
+                                */}
                                 <button
                                 type="button"
                                 disabled={logoutSubmitting}

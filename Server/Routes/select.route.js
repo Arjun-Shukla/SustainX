@@ -1,20 +1,13 @@
 const express = require("express");
 const plan = require("../Models/subscription.model");
 const User = require("../Models/user.model");
-const mongoose = require("mongoose");
 const authCheck = require("../Middlewares/authcheck.middleware");
 
 const router = express.Router();
 
 const select = router.post("/select", authCheck, async (req, res) => {
-  const { planId, teams, contributionHours } = req.body || {};
-
-  if (!mongoose.isValidObjectId(planId)) {
-    return res.status(400).json({
-      success: false,
-      message: "A valid plan ID is required.",
-    });
-  }
+  // planId is not required while the plans page is switched off
+  const { teams, contributionHours } = req.body || {};
 
   try {
     const user = await User.findById(req.userId).select("firstName lastName name email mobile");
@@ -28,7 +21,7 @@ const select = router.post("/select", authCheck, async (req, res) => {
 
     const userName = user.name?.trim() || [user.firstName, user.lastName].filter(Boolean).join(" ");
     const teamData = await plan.findOneAndUpdate(
-      { _id: planId, userId: req.userId },
+      { userId: req.userId },
       {
         $set: {
           teams,
@@ -41,16 +34,11 @@ const select = router.post("/select", authCheck, async (req, res) => {
       },
       {
         new: true,
+        upsert: true, // create the record if the user does not have one yet
+        sort: { teamsSelected: -1, _id: -1 },
         runValidators: true,
       },
     );
-
-    if (!teamData) {
-      return res.status(404).json({
-        success: false,
-        message: "The selected plan was not found for this account.",
-      });
-    }
 
     return res.status(200).json({
 
@@ -70,7 +58,7 @@ const select = router.post("/select", authCheck, async (req, res) => {
 
     return res.status(500).json({
       success: false,
-      message: "Unable to update the selected plan.",
+      message: "Unable to save your team selection.",
 
 
     });

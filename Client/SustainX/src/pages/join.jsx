@@ -45,15 +45,9 @@ const plans = [
 ];
 
 const Join = () => {
-    //   const navigate = useNavigate();
 
-    // const {
 
-    //     register,
-    //     handleSubmit,
-    //     formState: { errors, isSubmitting },
 
-    // } = useForm();
 
     const [selectedPlan, setSelectedPlan] = useState("plus");
     const [submit, setSubmit] = useState(false);
@@ -106,11 +100,7 @@ const Join = () => {
     return (
         <div className="min-h-screen w-full bg-[#080611] text-white relative overflow-hidden flex flex-col items-center justify-center px-5 py-16">
 
-            {/* Background Effects */}
-            {/* <div className="absolute -top-40 -left-40 w-96 h-96 bg-purple-700/30 blur-[130px] rounded-full pointer-events-none" /> */}
-            {/* <div className="absolute -bottom-40 -right-40 w-96 h-96 bg-fuchsia-700/30 blur-[130px] rounded-full pointer-events-none" /> */}
 
-            {/* Heading */}
             <div className="relative z-10 text-center mb-14">
                 <h1 className="text-4xl md:text-5xl font-bold tracking-tight">
                     Choose Your{" "}
@@ -127,7 +117,6 @@ const Join = () => {
                 <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-fuchsia-500 mx-auto mt-6 rounded-full" />
             </div>
 
-            {/* Subscription Cards */}
             <div className="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-7 w-full max-w-6xl">
 
                 {plans.map((plan) => {
@@ -147,14 +136,12 @@ const Join = () => {
                             }`}
                         >
                             <div aria-hidden="true" className="pointer-events-none select-none blur-[5px]">
-                                {/* Popular Badge */}
                                 {plan.popular && (
                                     <div className="absolute -top-4 right-6 bg-gradient-to-r from-purple-600 to-fuchsia-500 px-5 py-2 rounded-full text-sm font-semibold shadow-lg">
                                         ✦ Most Popular
                                     </div>
                                 )}
 
-                                {/* Plan Icon */}
                                 <div className="flex items-center gap-4 mb-7">
                                     <div className="w-14 h-14 rounded-2xl bg-purple-500/20 border border-purple-400/20 flex items-center justify-center">
                                         <Icon size={27} className="text-purple-300" />
@@ -170,7 +157,6 @@ const Join = () => {
                                     </div>
                                 </div>
 
-                                {/* Price */}
                                 <div className="mb-7">
                                     <span className="text-4xl font-bold">
                                         ₹{plan.price}
@@ -182,7 +168,6 @@ const Join = () => {
 
                                 <div className="h-px bg-white/10 mb-7" />
 
-                                {/* Features */}
                                 <ul className="space-y-5 flex-1">
                                     {plan.features.map((feature, index) => (
                                         <li
@@ -198,7 +183,6 @@ const Join = () => {
                                     ))}
                                 </ul>
 
-                                {/* Selection Indicator */}
                                 <div className="mt-7 flex items-center gap-2 text-sm">
                                     <div
                                         className={`w-4 h-4 rounded-full border flex items-center justify-center ${
@@ -225,7 +209,6 @@ const Join = () => {
                 })}
             </div>
 
-            {/* Next Button */}
             <div className="relative z-10 mt-14">
                 <button
                     type="button"

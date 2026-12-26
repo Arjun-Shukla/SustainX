@@ -124,14 +124,10 @@ const TeamSelection = ({ onTeamsSelected = () => {} }) => {
     return (
         <div className="relative w-full h-full min-h-0 bg-[#080611] text-white overflow-x-hidden overflow-y-auto px-5 sm:px-8 lg:px-12 py-10">
 
-            {/* Background Effects */}
-            {/* <div className="absolute top-0 left-0 w-80 h-80 bg-purple-700/20 blur-[130px] rounded-full pointer-events-none" /> */}
 
-            {/* <div className="absolute bottom-0 right-0 w-96 h-96 bg-fuchsia-700/20 blur-[140px] rounded-full pointer-events-none" /> */}
 
             <div className="relative z-10 max-w-5xl mx-auto">
 
-                {/* Header */}
                 <div className="text-center mb-12">
 
                     <div className="w-14 h-14 mx-auto mb-5 rounded-2xl bg-purple-500/20 border border-purple-400/20 flex items-center justify-center">
@@ -153,7 +149,6 @@ const TeamSelection = ({ onTeamsSelected = () => {} }) => {
 
                 </div>
 
-                {/* Team Selection */}
                 <div className="mb-14">
 
                     <div className="flex items-center justify-between mb-6 flex-wrap gap-3">
@@ -174,7 +169,6 @@ const TeamSelection = ({ onTeamsSelected = () => {} }) => {
 
                     </div>
 
-                    {/* Teams Grid */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 
                         {teams.map((team) => {
@@ -217,7 +211,6 @@ const TeamSelection = ({ onTeamsSelected = () => {} }) => {
                     </div>
                 </div>
 
-                {/* Contribution Hours */}
                 <div className="max-w-3xl mx-auto mb-12">
 
                     <div className="text-center mb-8">
@@ -236,7 +229,6 @@ const TeamSelection = ({ onTeamsSelected = () => {} }) => {
 
                     </div>
 
-                    {/* Hours Options */}
                     <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
 
                         {contributionHours.map((hours) => {
@@ -273,7 +265,6 @@ const TeamSelection = ({ onTeamsSelected = () => {} }) => {
                     </div>
                 </div>
 
-                {/* Submit Button */}
                 <div className="flex justify-center pb-8">
 
                     <button

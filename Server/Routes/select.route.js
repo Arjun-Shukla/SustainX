@@ -6,7 +6,6 @@ const authCheck = require("../Middlewares/authcheck.middleware");
 const router = express.Router();
 
 const select = router.post("/select", authCheck, async (req, res) => {
-  // planId is not required while the plans page is switched off
   const { teams, contributionHours } = req.body || {};
 
   try {
@@ -34,7 +33,7 @@ const select = router.post("/select", authCheck, async (req, res) => {
       },
       {
         new: true,
-        upsert: true, // create the record if the user does not have one yet
+        upsert: true,
         sort: { teamsSelected: -1, _id: -1 },
         runValidators: true,
       },

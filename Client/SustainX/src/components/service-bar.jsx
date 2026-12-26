@@ -72,16 +72,13 @@ const ServiceCards = () => {
             id="services"
             className="relative overflow-hidden bg-[#080B0B] px-5 text-white sm:px-8 lg:px-10"
         >
-            {/* Background glow */}
             <div className="pointer-events-none absolute left-1/2 top-20 h-64 w-64 -translate-x-1/2 rounded-full bg-purple-600/[0.08] blur-[100px]" />
 
             <div className="relative z-10 mx-auto w-full max-w-6xl">
 
-                {/* Section heading */}
                 <Reveal>
                     <div className="mb-10 text-center">
                         <span className="inline-flex items-center gap-2 rounded-full border border-purple-500/20 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em]">
-                            {/* <span className="h-1.5 w-1.5 rounded-full bg-purple-400" /> */}
                             What We Offer
                         </span>
 
@@ -99,17 +96,14 @@ const ServiceCards = () => {
                     </div>
                 </Reveal>
 
-                {/* Cards */}
                 <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
                     {services.map(({ number, label, title, description, action, Icon }, index) => (
                         <Reveal key={number} delay={index * 150}>
                             <article
                                 className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-[#101015] p-6 transition-all duration-300 hover:-translate-y-2 hover:border-purple-400/40 hover:bg-[#131019] hover:shadow-[0_16px_45px_rgba(168,85,247,0.10)] sm:p-7"
                             >
-                                {/* Hover glow */}
                                 <div className="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-purple-500/[0.06] blur-3xl transition-all duration-500 group-hover:bg-purple-500/20" />
 
-                                {/* Number and icon */}
                                 <div className="relative flex items-center justify-between">
                                     <span className="text-xs font-semibold tracking-[0.2em] text-purple-400">
                                         {number} / {label}
@@ -120,7 +114,6 @@ const ServiceCards = () => {
                                     </div>
                                 </div>
 
-                                {/* Card content */}
                                 <h3 className="relative mt-7 text-xl font-bold tracking-tight text-white transition-colors group-hover:text-purple-200 sm:text-2xl">
                                     {title}
                                 </h3>
@@ -129,7 +122,6 @@ const ServiceCards = () => {
                                     {description}
                                 </p>
 
-                                {/* Bottom accent */}
                                 <div className="relative mt-7 flex items-center justify-between border-t border-white/[0.08] pt-5">
                                     <span className="text-sm font-semibold text-gray-300 transition-colors group-hover:text-purple-300">
                                         {action}
@@ -143,7 +135,6 @@ const ServiceCards = () => {
                                     </div>
                                 </div>
 
-                                {/* Bottom glowing line */}
                                 <div className="absolute bottom-0 left-1/2 h-px w-0 -translate-x-1/2 bg-gradient-to-r from-transparent via-purple-400 to-transparent transition-all duration-500 group-hover:w-3/4" />
                             </article>
                         </Reveal>

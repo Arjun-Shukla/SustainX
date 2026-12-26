@@ -3,10 +3,6 @@ import Hero from '../components/hero'
 import Servicebar from '../components/service-bar'
 import NetworkStats from '../components/NetworkStats'
 import Achievements from '../components/achievements'
-import Join from '../pages/join'
-import TeamSelection from '../pages/select'
-import Login from '../pages/login'
-import Signup from '../pages/signup'
 import Teams from '../pages/teams'
 
 const Router = createBrowserRouter([
@@ -18,10 +14,6 @@ const Router = createBrowserRouter([
         <Servicebar />
         <NetworkStats />
         <Achievements />
-        {/* <Join />
-        <TeamSelection />
-        <Login />
-        <Signup /> */}
       </>
     )
   },

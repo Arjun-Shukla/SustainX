@@ -12,8 +12,6 @@ import NetworkStats from './components/NetworkStats'
 import Achievements from './components/achievements'
 import Footer from './components/footer'
 import Teams from './pages/teams'
-// Plans page is switched off for now
-// import Join from './pages/join'
 import HackUpdates from './pages/hackupdates'
 import Select from './pages/select'
 import Login from './pages/login'
@@ -125,8 +123,6 @@ function AppContent() {
             } />
             <Route path="/teams" element={<Teams />} />
 
-            {/* Plans page is switched off for now */}
-            {/* <Route path="/join" element={<RequireAuth><Join /></RequireAuth>} /> */}
             <Route path="/join" element={<Navigate to="/hackupdate" replace />} />
 
             <Route path="/hackupdate" element={<HackUpdates user={user} />} />

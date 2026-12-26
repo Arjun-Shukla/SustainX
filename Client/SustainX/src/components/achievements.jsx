@@ -1,7 +1,6 @@
 
 import React, { useEffect, useRef, useState } from "react";
 
-// LEFT SIDE ACHIEVEMENTS
 const leftAchievements = [
     {
         title: "National Hackathon DTU",
@@ -29,7 +28,6 @@ const leftAchievements = [
     },
 ];
 
-// RIGHT SIDE ACHIEVEMENTS
 const rightAchievements = [
     {
         title: "RDV Finals IIT Delhi",
@@ -57,7 +55,6 @@ const rightAchievements = [
     },
 ];
 
-// ACHIEVEMENT CARD
 const AchievementCard = ({ item, index, side }) => {
     const cardRef = useRef(null);
     const [visible, setVisible] = useState(false);
@@ -108,7 +105,6 @@ const AchievementCard = ({ item, index, side }) => {
                     : "0ms",
             }}
         >
-            {/* IMAGE SECTION */}
             <div className="relative h-64 w-full overflow-hidden bg-[#1b1523]">
                 <img
                     src={item.image}
@@ -128,7 +124,6 @@ const AchievementCard = ({ item, index, side }) => {
         " />
             </div>
 
-            {/* TEXT SECTION */}
             <div className="p-6">
                 <h3 className="
           mb-3 text-xl font-bold
@@ -150,7 +145,6 @@ const AchievementCard = ({ item, index, side }) => {
     );
 };
 
-// MAIN ACHIEVEMENTS COMPONENT
 const Achievements = () => {
     return (
         <section
@@ -164,7 +158,6 @@ const Achievements = () => {
   "
         >
 
-            {/* SECTION HEADING */}
             <div className="mb-16 mx-auto max-w-4xl text-center">
 
                 <span className="
@@ -194,7 +187,6 @@ const Achievements = () => {
 
             </div>
 
-            {/* ACHIEVEMENTS GALLERY */}
             <div className="
   mx-auto
   flex
@@ -206,7 +198,6 @@ const Achievements = () => {
   max-[550px]:flex-col
 ">
 
-                {/* LEFT COLUMN */}
                 <div className="
           flex min-w-0 flex-1
           flex-col gap-9
@@ -222,7 +213,6 @@ const Achievements = () => {
                     ))}
                 </div>
 
-                {/* RIGHT COLUMN */}
                 <div className="
           flex min-w-0 flex-1
           flex-col gap-9

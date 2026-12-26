@@ -79,20 +79,6 @@ const Header = ({ user, isMobileMenuOpen, onMobileMenuToggle, onUserChange }) =>
         }
     }
 
-    // Plan badge is switched off while the plans page is off
-    // const planTier = user?.plan?.toLowerCase().includes('free')
-    //     ? 'FREE'
-    //     : user?.plan?.toLowerCase().includes('plus')
-    //         ? 'PLUS'
-    //         : user?.plan?.toLowerCase().includes('pro')
-    //             ? 'PRO'
-    //             : null;
-    // const planLabel = planTier;
-    // const planColors = {
-    //     FREE: 'border-emerald-400/40 bg-emerald-500/15 text-emerald-300',
-    //     PLUS: 'border-orange-400/40 bg-orange-500/15 text-orange-300',
-    //     PRO: 'border-purple-400/40 bg-purple-500/15 text-purple-300',
-    // };
 
 
     return (
@@ -101,7 +87,6 @@ const Header = ({ user, isMobileMenuOpen, onMobileMenuToggle, onUserChange }) =>
             <header className="sticky top-0 z-50 border-b border-purple-500/20 bg-[#080B0B]/95 backdrop-blur-xl">
                 <div className="relative mx-auto flex h-20 w-full items-center justify-between gap-2 px-3 sm:px-8">
 
-                    {/* {left} */}
 
                     <NavLink
                         to="/"
@@ -114,7 +99,6 @@ const Header = ({ user, isMobileMenuOpen, onMobileMenuToggle, onUserChange }) =>
                         />
                     </NavLink>
 
-                    {/* {center} */}
 
                     <div className="min-w-0 flex-1 whitespace-nowrap text-center text-lg font-extrabold tracking-tight sm:text-3xl">
 
@@ -125,21 +109,10 @@ const Header = ({ user, isMobileMenuOpen, onMobileMenuToggle, onUserChange }) =>
 
                     </div>
 
-                    {/* {right} */}
 
                     <div className="flex shrink-0 items-center gap-1 sm:gap-2">
                         {
                             user ? <>
-                                {/* Plan badge is switched off
-                                {planTier && (
-                                    <span
-                                        title={planLabel}
-                                        className={`max-w-[3.5rem] truncate rounded-lg border px-1.5 py-2 text-[8px] font-bold tracking-wide sm:max-w-none sm:px-3 sm:text-xs sm:tracking-wider ${planColors[planTier]}`}
-                                    >
-                                        {planLabel}
-                                    </span>
-                                )}
-                                */}
                                 <button
                                 type="button"
                                 disabled={logoutSubmitting}

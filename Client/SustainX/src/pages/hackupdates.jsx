@@ -28,7 +28,6 @@ const HackUpdates = ({ user }) => {
     return (
         <div className="relative min-h-screen w-full bg-[#080611] px-4 pt-24 pb-16 text-white sm:px-8">
 
-            {/* Join Teams button (top right) */}
             <div className="fixed right-4 top-28 z-30 sm:right-8 lg:top-24">
                 {user?.teamsSelected ? (
                     <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-950/90 px-5 py-3 text-sm font-semibold text-emerald-300">
@@ -46,7 +45,6 @@ const HackUpdates = ({ user }) => {
                 )}
             </div>
 
-            {/* Heading */}
             <div className="mb-12 text-center">
                 <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl border border-purple-400/20 bg-purple-500/20">
                     <Trophy size={28} className="text-purple-300" />
@@ -66,7 +64,6 @@ const HackUpdates = ({ user }) => {
                 <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-gradient-to-r from-purple-500 to-fuchsia-500" />
             </div>
 
-            {/* Table */}
             <div className="mx-auto max-w-5xl overflow-x-auto rounded-2xl border border-purple-400/30 shadow-[0_0_35px_rgba(168,85,247,0.2)]">
                 <table className="w-full border-collapse text-left text-sm sm:text-base">
                     <thead className="bg-gradient-to-r from-purple-600 to-fuchsia-600">
@@ -79,7 +76,6 @@ const HackUpdates = ({ user }) => {
 
                     <tbody>
                         {hackathons.map(({ name, lastDate, link }, index) => {
-                            // A different hue for every row
                             const hue = (index * 360) / hackathons.length;
 
                             return (

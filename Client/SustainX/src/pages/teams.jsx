@@ -1,8 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
 
-// ==========================================
-// MENTORS DATA
-// ==========================================
 
 const mentors = [
     {
@@ -31,9 +28,6 @@ const mentors = [
     },
 ];
 
-// ==========================================
-// FOUNDER DATA
-// ==========================================
 
 const founder = {
     name: "Arjun Shukla",
@@ -44,9 +38,6 @@ const founder = {
     github: "https://github.com/Arjun-Shukla",
 };
 
-// ==========================================
-// CO-FOUNDERS DATA
-// ==========================================
 
 const coFounders = [
     {
@@ -83,9 +74,6 @@ const coFounders = [
     },
 ];
 
-// ==========================================
-// DEPARTMENT TEAMS DATA
-// ==========================================
 
 const teams = [
     {
@@ -269,9 +257,6 @@ const teams = [
     },
 ];
 
-// ==========================================
-// SCROLL REVEAL ANIMATION
-// ==========================================
 
 const Reveal = ({ children, delay = 0 }) => {
     const revealRef = useRef(null);
@@ -316,9 +301,6 @@ const Reveal = ({ children, delay = 0 }) => {
     );
 };
 
-// ==========================================
-// SOCIAL LINKS
-// ==========================================
 
 const SocialLinks = ({ linkedin, github }) => {
     return (
@@ -364,9 +346,6 @@ const SocialLinks = ({ linkedin, github }) => {
     );
 };
 
-// ==========================================
-// PROFILE CARD
-// ==========================================
 
 const ProfileCard = ({ member, featured = false }) => {
     return (
@@ -383,7 +362,6 @@ const ProfileCard = ({ member, featured = false }) => {
       `}
         >
 
-            {/* IMAGE */}
             <div
                 className={`
           relative w-full overflow-hidden
@@ -403,7 +381,6 @@ const ProfileCard = ({ member, featured = false }) => {
                 />
             </div>
 
-            {/* MEMBER DETAILS */}
             <div className="p-5 text-center">
 
                 <p className="
@@ -421,7 +398,6 @@ const ProfileCard = ({ member, featured = false }) => {
                     {member.name}
                 </h3>
 
-                {/* MEMBER BIO */}
                 <p className="
           mx-auto mt-3 max-w-sm
           text-sm leading-6
@@ -430,7 +406,6 @@ const ProfileCard = ({ member, featured = false }) => {
                     {member.description}
                 </p>
 
-                {/* SOCIAL LINKS */}
                 <SocialLinks
                     linkedin={member.linkedin}
                     github={member.github}
@@ -442,9 +417,6 @@ const ProfileCard = ({ member, featured = false }) => {
     );
 };
 
-// ==========================================
-// SECTION HEADING
-// ==========================================
 
 const SectionHeading = ({ eyebrow, title, description }) => {
     return (
@@ -483,9 +455,6 @@ const SectionHeading = ({ eyebrow, title, description }) => {
     );
 };
 
-// ==========================================
-// TEAM CONTAINER
-// ==========================================
 
 const TeamContainer = ({ team, index }) => {
     return (
@@ -500,7 +469,6 @@ const TeamContainer = ({ team, index }) => {
         hover:border-purple-500/40
       ">
 
-                {/* TEAM HEADING */}
                 <div className="mb-8">
 
                     <span className="
@@ -524,7 +492,6 @@ const TeamContainer = ({ team, index }) => {
 
                 </div>
 
-                {/* TEAM LEAD AND CO-LEAD */}
                 <div className="
           mx-auto grid max-w-3xl
           grid-cols-2 gap-5 md:gap-8
@@ -547,9 +514,6 @@ const TeamContainer = ({ team, index }) => {
     );
 };
 
-// ==========================================
-// MAIN OUR TEAMS COMPONENT
-// ==========================================
 
 const OurTeams = () => {
     return (
@@ -565,9 +529,6 @@ const OurTeams = () => {
 
             <div className="mx-auto max-w-6xl">
 
-                {/* ==================================
-            PAGE HEADING
-        ================================== */}
 
                 <Reveal>
 
@@ -603,9 +564,6 @@ const OurTeams = () => {
 
                 </Reveal>
 
-                {/* ==================================
-            1. MEET OUR MENTORS
-        ================================== */}
 
                 <Reveal>
 
@@ -641,9 +599,6 @@ const OurTeams = () => {
 
                 </Reveal>
 
-                {/* ==================================
-            2. FOUNDING MEMBERS
-        ================================== */}
 
                 <Reveal>
 
@@ -660,7 +615,6 @@ const OurTeams = () => {
                             description="The visionaries building and shaping the SustainX community."
                         />
 
-                        {/* FOUNDER - CENTERED */}
                         <div className="
               mb-14 flex
               justify-center
@@ -679,7 +633,6 @@ const OurTeams = () => {
 
                         </div>
 
-                        {/* CO-FOUNDERS HEADING */}
                         <div className="mb-8 text-center">
 
                             <h3 className="
@@ -697,7 +650,6 @@ const OurTeams = () => {
 
                         </div>
 
-                        {/* FOUR CO-FOUNDERS */}
                         <div className="
               flex flex-row flex-wrap
               justify-center gap-6
@@ -723,9 +675,6 @@ const OurTeams = () => {
 
                 </Reveal>
 
-                {/* ==================================
-            3 TO 11. DEPARTMENT TEAMS
-        ================================== */}
 
                 <div className="flex flex-col gap-10">
 

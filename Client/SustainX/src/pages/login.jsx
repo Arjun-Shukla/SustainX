@@ -58,17 +58,10 @@ const Login = () => {
     return (
         <div className="relative w-full h-full min-h-0 overflow-y-auto bg-[#080611] text-white flex items-center justify-center px-5 py-10">
 
-            {/* Background Effects */}
-            {/* <div className="absolute top-[-100px] left-1/2 -translate-x-1/2 w-[350px] h-[350px] bg-purple-600/20 blur-[120px] rounded-full pointer-events-none" /> */}
-            {/* <div className="absolute bottom-[-100px] right-[-80px] w-[300px] h-[300px] bg-fuchsia-600/10 blur-[120px] rounded-full pointer-events-none" /> */}
 
-            {/* Login Card */}
             <div className="relative w-full max-w-[430px]">
 
                 <div className="text-center mb-9">
-                    {/* <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-600 to-fuchsia-600 shadow-lg shadow-purple-900/30 mb-5">
-                        <span className="text-3xl font-black">S</span>
-                    </div> */}
 
                     <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">
                         Welcome to <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-fuchsia-400">SustainX</span>
@@ -83,7 +76,6 @@ const Login = () => {
 
                     <form onSubmit={handleLogin} className="space-y-6">
 
-                        {/* Username */}
                         <div>
                             <label className="block text-sm font-medium text-gray-300 mb-2">
                                 Email
@@ -107,7 +99,6 @@ const Login = () => {
                             </div>
                         </div>
 
-                        {/* Password */}
                         <div>
                             <label className="block text-sm font-medium text-gray-300 mb-2">
                                 Password
@@ -131,7 +122,6 @@ const Login = () => {
                             </div>
                         </div>
 
-                        {/* Login Button */}
                         <button
                             type="submit"
                             disabled={submit}

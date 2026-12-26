@@ -11,7 +11,6 @@ const Sidebar = ({ isMobileMenuOpen, onMobileMenuClose, user }) => {
     return (
         <aside className="fixed left-0 right-0 top-20 z-40 w-full border-b border-purple-500/20 bg-[#0B0B0F]/95 px-4 py-3 backdrop-blur-xl lg:right-auto lg:h-[calc(100vh-5rem)] lg:w-64 lg:border-b-0 lg:border-r lg:px-4 lg:py-8">
 
-            {/* Sidebar heading */}
             <div className="mb-8 hidden px-3 lg:block">
                 <p className="text-xs font-semibold uppercase tracking-[0.25em] text-purple-400">
                     Workspace
@@ -21,7 +20,6 @@ const Sidebar = ({ isMobileMenuOpen, onMobileMenuClose, user }) => {
                 </p>
             </div>
 
-            {/* Navigation links */}
             <nav aria-label="Main navigation" className="hidden lg:block">
                 <ul className="space-y-3">
                     {links.map(({ name, href, Icon }) => (
@@ -99,16 +97,12 @@ const Sidebar = ({ isMobileMenuOpen, onMobileMenuClose, user }) => {
                 </ul>
             </nav>
 
-            {/* Bottom community badge */}
             <div className="absolute bottom-6 left-4 right-4 hidden rounded-xl border border-purple-500/15 bg-purple-500/[0.05] p-4 lg:block">
                 <div className="flex items-center gap-2">
                     <span className="text-xs font-medium text-gray-300">
                         Your Journey Starts Here
                     </span>
                 </div>
-                {/* <p className="mt-2 text-xs leading-relaxed text-gray-500">
-                    Connect. Collaborate. Create impact.
-                </p> */}
             </div>
 
         </aside>

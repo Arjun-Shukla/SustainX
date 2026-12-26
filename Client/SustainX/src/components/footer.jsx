@@ -19,7 +19,6 @@ const Footer = () => {
         max-lg:w-full
       "
     >
-      {/* MAIN FOOTER */}
       <div className="
         mx-auto
         max-w-7xl
@@ -30,7 +29,6 @@ const Footer = () => {
         max-md:gap-12
       ">
 
-        {/* LEFT SECTION */}
         <div className="
           flex
           flex-col
@@ -39,7 +37,6 @@ const Footer = () => {
           flex-1
         ">
 
-          {/* LOGO */}
           <div>
             <a href="/" className="inline-flex items-center">
               <img
@@ -70,7 +67,6 @@ const Footer = () => {
             </p>
           </div>
 
-          {/* HEAD OFFICE ADDRESS */}
           <div>
             <h3 className="
               mb-4
@@ -97,7 +93,6 @@ const Footer = () => {
 
         </div>
 
-        {/* RIGHT SECTION */}
         <div className="
           flex
           flex-1
@@ -106,7 +101,6 @@ const Footer = () => {
           gap-12
         ">
 
-          {/* NAVIGATION LINKS */}
           <div>
             <h3 className="
               mb-6
@@ -157,7 +151,6 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* CONTACT DETAILS */}
           <div>
             <h3 className="
               mb-6
@@ -172,7 +165,6 @@ const Footer = () => {
 
             <div className="flex flex-col gap-5">
 
-              {/* MOBILE NUMBER */}
               <a
                 href="tel:+917607104099"
                 className="
@@ -200,7 +192,6 @@ const Footer = () => {
                 +91 7607104099
               </a>
 
-              {/* EMAIL */}
               <a
                 href="mailto:sustainx.community@gmail.com"
                 className="
@@ -269,7 +260,6 @@ const Footer = () => {
 
       </div>
 
-      {/* BOTTOM COPYRIGHT */}
       <div className="
         mx-auto
         mt-16

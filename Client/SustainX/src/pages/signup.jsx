@@ -142,18 +142,10 @@ const Signup = () => {
     return (
         <div className="relative w-full h-full min-h-0 overflow-y-auto bg-[#080611] text-white flex items-center justify-center px-5 py-10">
 
-            {/* Background Effects */}
-            {/* <div className="absolute top-[-100px] left-1/2 -translate-x-1/2 w-[350px] h-[350px] bg-purple-600/20 blur-[120px] rounded-full pointer-events-none" /> */}
-            {/* <div className="absolute bottom-[-100px] right-[-80px] w-[300px] h-[300px] bg-fuchsia-600/10 blur-[120px] rounded-full pointer-events-none" /> */}
 
-            {/* Registration Container */}
             <div className="relative w-full max-w-[480px] my-auto">
 
-                {/* Heading */}
                 <div className="text-center mb-8">
-                    {/* <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-600 to-fuchsia-600 shadow-lg shadow-purple-900/30 mb-5">
-                        <span className="text-3xl font-black">S</span>
-                    </div> */}
 
                     <h1 className="text-3xl sm:text-4xl font-bold tracking-tight">
                         Join{" "}
@@ -167,7 +159,6 @@ const Signup = () => {
                     </p>
                 </div>
 
-                {/* Form Card */}
                 <div className="bg-[#12101f]/90 border border-white/[0.08] rounded-3xl p-6 sm:p-8 shadow-2xl shadow-black/30 backdrop-blur-xl">
 
                     <form onSubmit={handleRegister} className="space-y-5">
@@ -208,7 +199,6 @@ const Signup = () => {
                             );
                         })}
 
-                        {/* Create Account Button */}
                         <button
                             type="submit"
                             disabled={submit}
@@ -256,7 +246,6 @@ const Signup = () => {
                     </div>
                 )}
 
-                {/* Login Redirect */}
                 <p className="text-center text-sm text-gray-400 mt-6">
                     Already have an account?{" "}
 
@@ -264,7 +253,6 @@ const Signup = () => {
 
                         <button
                             type="button"
-                            // onClick={() => navigate("/login")}
                             className="text-purple-400 font-semibold hover:text-fuchsia-400 transition-colors cursor-pointer"
                         >
                             Login Now

@@ -2,7 +2,7 @@ import React from 'react';
 import { ArrowUpRight, CalendarDays, Megaphone, Video } from 'lucide-react';
 
 const announcements = [
-    
+
     // {
     //     id: 1,
     //     color: 'blue',
@@ -10,7 +10,7 @@ const announcements = [
     //     title: 'Community Meet-up',
     //     message: 'Join us to discuss upcoming hackathons and form your teams.',
     //     date: '30 Dec 2026, 7:00 PM',
-    //     link: 'https://meet.google.com/abc-defg-hij', 
+    //     link: 'https://meet.google.com/abc-defg-hij',
     // },
     {
         id: 2,
@@ -91,19 +91,12 @@ const Announcement = () => {
         >
             <div className="mx-auto w-full max-w-6xl">
 
-                {/* Section heading */}
                 <div className="mb-8 text-center">
                     <span className="inline-flex items-center gap-2 rounded-full border border-purple-500/20 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em]">
                         <Megaphone size={14} className="text-purple-400" />
                         Announcements
                     </span>
 
-                    {/* <h2 className="mt-5 text-3xl font-extrabold tracking-tight sm:text-4xl">
-                        Latest{' '}
-                        <span className="bg-gradient-to-r from-purple-300 via-purple-500 to-fuchsia-400 bg-clip-text text-transparent">
-                            Updates
-                        </span>
-                    </h2> */}
                 </div>
 
                 <div className="flex flex-col gap-4">
@@ -147,7 +140,6 @@ const Announcement = () => {
                                     )}
                                 </div>
 
-                                {/* Button appears only when a link is given */}
                                 {link && (
                                     <a
                                         href={link}

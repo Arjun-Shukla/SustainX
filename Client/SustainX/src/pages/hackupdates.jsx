@@ -2,7 +2,7 @@ import { ArrowRight, CalendarDays, Check, ExternalLink, Trophy } from "lucide-re
 import { NavLink } from "react-router-dom";
 
 const hackathons = [
-    { name: "Hackathon 1", lastDate: "DD MMM YYYY", link: "https://example.com" },
+    { name: "LightHouse Hackathon", lastDate: "31/12/2026", link: "https://unstop.com/o/3GXySDL?lb=ZGKLtTlK&utm_medium=Share&utm_source=online_coding_challenge&utm_campaign=Priyakum81759" },
     { name: "Hackathon 2", lastDate: "DD MMM YYYY", link: "https://example.com" },
     { name: "Hackathon 3", lastDate: "DD MMM YYYY", link: "https://example.com" },
     { name: "Hackathon 4", lastDate: "DD MMM YYYY", link: "https://example.com" },

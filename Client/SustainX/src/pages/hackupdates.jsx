@@ -2,11 +2,11 @@ import { ArrowRight, CalendarDays, Check, ExternalLink, Trophy } from "lucide-re
 import { NavLink } from "react-router-dom";
 
 const hackathons = [
-    { name: "LightHouse Hackathon", lastDate: "31/12/2027", link: "https://unstop.com/o/3GXySDL?lb=ZGKLtTlK&utm_medium=Share&utm_source=online_coding_challenge&utm_campaign=Priyakum81759" },
-    { name: "Hackathon 2", lastDate: "DD MMM YYYY", link: "https://example.com" },
-    { name: "Hackathon 3", lastDate: "DD MMM YYYY", link: "https://example.com" },
-    { name: "Hackathon 4", lastDate: "DD MMM YYYY", link: "https://example.com" },
-    { name: "Hackathon 5", lastDate: "DD MMM YYYY", link: "https://example.com" },
+    { name: "LightHouse Hackathon", lastDate: "31 Dec 2026", link: "https://unstop.com/o/3GXySDL?lb=ZGKLtTlK&utm_medium=Share&utm_source=online_coding_challenge&utm_campaign=Priyakum81759" },
+    { name: "Hacksprint 3.0", lastDate: "28 Dec 2026", link: "https://hacksprint-3.devfolio.co/overview" },
+    { name: "Winter of Code 6.0", lastDate: "31 Dec 2026", link: "https://woc6.devfolio.co/overview" },
+    { name: "404 Not Found:Hackathon edition", lastDate: "30 Jan 27", link: "https://unstop.com/hackathons/404-not-foundhackathon-edition-404-afterhours-1828118" },
+    { name: "IRYS Presents Prove & Build", lastDate: "01 Jan 2027", link: "https://hack2skill.com/event/irys_hackathon/?utm_source=hack2skill&utm_medium=homepage" },
     { name: "Hackathon 6", lastDate: "DD MMM YYYY", link: "https://example.com" },
     { name: "Hackathon 7", lastDate: "DD MMM YYYY", link: "https://example.com" },
     { name: "Hackathon 8", lastDate: "DD MMM YYYY", link: "https://example.com" },

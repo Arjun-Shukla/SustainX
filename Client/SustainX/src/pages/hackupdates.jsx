@@ -2,7 +2,7 @@ import { ArrowRight, CalendarDays, Check, ExternalLink, Trophy } from "lucide-re
 import { NavLink } from "react-router-dom";
 
 const hackathons = [
-    { name: "LightHouse Hackathon", lastDate: "31 Dec 2026", link: "https://unstop.com/o/3GXySDL?lb=ZGKLtTlK&utm_medium=Share&utm_source=online_coding_challenge&utm_campaign=Priyakum81759" },
+    { name: "HackTU 8.0", lastDate: "18 Jan 2027", link: "https://hacktu-8.devfolio.co/overview" },
     { name: "Hacksprint 3.0", lastDate: "28 Dec 2026", link: "https://hacksprint-3.devfolio.co/overview" },
     { name: "Winter of Code 6.0", lastDate: "31 Dec 2026", link: "https://woc6.devfolio.co/overview" },
     { name: "404 Not Found:Hackathon edition", lastDate: "30 Jan 27", link: "https://unstop.com/hackathons/404-not-foundhackathon-edition-404-afterhours-1828118" },

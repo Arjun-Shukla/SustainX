@@ -3,8 +3,8 @@ import { NavLink } from "react-router-dom";
 
 const hackathons = [
     { name: "HackTU 8.0", lastDate: "18 Jan 2027", link: "https://hacktu-8.devfolio.co/overview" },
-    { name: "Hacksprint 3.0", lastDate: "28 Dec 2026", link: "https://hacksprint-3.devfolio.co/overview" },
-    { name: "Winter of Code 6.0", lastDate: "31 Dec 2026", link: "https://woc6.devfolio.co/overview" },
+    { name: "HackJNU5.0", lastDate: "19 Jan 2027", link: "https://hackjnu5.devfolio.co/schedule" },
+    { name: "Flat Hack", lastDate: "25 Jan 2027", link: "https://flat-hack.devfolio.co/" },
     { name: "404 Not Found:Hackathon edition", lastDate: "30 Jan 27", link: "https://unstop.com/hackathons/404-not-foundhackathon-edition-404-afterhours-1828118" },
     { name: "IRYS Presents Prove & Build", lastDate: "01 Jan 2027", link: "https://hack2skill.com/event/irys_hackathon/?utm_source=hack2skill&utm_medium=homepage" },
     { name: "CodeBuild 2.0", lastDate: "04 Jan 2027", link: "https://unstop.com/hackathons/codebuild-20-cobuild-1772164" },
@@ -13,9 +13,9 @@ const hackathons = [
     { name: "LNMHacks 9.0", lastDate: "21 Jan 2027", link: "https://dorahacks.io/hackathon/lnmhacks9/detail" },
     { name: "TecHacks 5.0", lastDate: "31 Dec 2027", link: "https://techacks05.devfolio.co/overview" },
     { name: "ECLIPSE 7.0", lastDate: "20 Mar 2027", link: "https://eclipse.devfolio.co/overview" },
-    { name: "Hack Nexus 2027", lastDate: "31 Dec 2026", link: "https://hack-nexus.devfolio.co/overview" },
+    { name: "HACKNOVATE 8.0", lastDate: "20 Jan 2027", link: "https://hack2skill.com/event/hacknovate8/?utm_source=hack2skill&utm_medium=homepage" },
     { name: "HACK 6.0", lastDate: "03 Jan 2027", link: "https://hack-1736.devfolio.co/overview" },
-    { name: "GOA BUILDATHON 27", lastDate: "31 Dec 2026", link: "https://goa-buildathon.devfolio.co/overview" },
+    { name: "InnovateNSUT'27", lastDate: "15 Jan 2027", link: "https://unstop.com/hackathons/innovatensut27-avinya27-netaji-subhas-university-of-technology-nsut-delhi-1903124" },
     { name: "Hack&Chill 4.0", lastDate: "25 Jan 27", link: "https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966" },
     { name: "Open Terminal Season 1", lastDate: "01 Feb 27", link: "https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333" },
     { name: "HackRift", lastDate: "19 Feb 27", link: "https://unstop.com/hackathons/hackrift-hoollow-1865420" },

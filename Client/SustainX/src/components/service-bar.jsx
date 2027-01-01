@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Trophy, Network, Code2, ArrowUpRight } from 'lucide-react';
 
-const Reveal = ({ children, delay = 0 }) => {
+export const Reveal = ({ children, delay = 0 }) => {
     const revealRef = useRef(null);
     const [visible, setVisible] = useState(false);
 

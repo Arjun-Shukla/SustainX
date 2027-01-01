@@ -52,6 +52,16 @@ const Hero = () => {
                             </span>
                         </NavLink>
 
+                        <NavLink
+                            to="/solutions"
+                            className="group inline-flex items-center justify-center gap-2 rounded-xl border border-purple-400/40 bg-purple-500/10 px-7 py-3.5 font-semibold text-purple-200 transition duration-300 hover:-translate-y-1 hover:border-purple-400 hover:bg-purple-500/20 hover:text-white hover:shadow-[0_0_20px_rgba(168,85,247,0.25)]"
+                        >
+                            Explore SustainX Solutions
+                            <span className="transition-transform duration-300 group-hover:translate-x-1">
+                                →
+                            </span>
+                        </NavLink>
+
                     </div>
 
                     <div className="mt-12 flex items-center gap-3">

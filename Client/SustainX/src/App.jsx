@@ -8,11 +8,13 @@ import Navbar from './components/Navbar-aside'
 import Hero from './components/hero'
 import Servicebar from './components/service-bar'
 import Announcement from './components/Announcement'
+import SolutionsPromo from './components/SolutionsPromo'
 import NetworkStats from './components/NetworkStats'
 import Achievements from './components/achievements'
 import Footer from './components/footer'
 import Teams from './pages/teams'
 import HackUpdates from './pages/hackupdates'
+import Solutions from './pages/solutions'
 import Select from './pages/select'
 import Login from './pages/login'
 import Signup from './pages/signup'
@@ -114,6 +116,8 @@ function AppContent() {
 
                 <Servicebar />
 
+                <SolutionsPromo />
+
                 <NetworkStats />
 
                 <Achievements />
@@ -122,6 +126,8 @@ function AppContent() {
 
             } />
             <Route path="/teams" element={<Teams />} />
+
+            <Route path="/solutions" element={<Solutions />} />
 
             <Route path="/join" element={<Navigate to="/hackupdate" replace />} />
 

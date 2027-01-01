@@ -1,4 +1,4 @@
-import { House, LogIn, Users } from 'lucide-react';
+import { Briefcase, House, LogIn, Users } from 'lucide-react';
 import { NavLink } from 'react-router-dom'
 
 
@@ -6,6 +6,7 @@ const Sidebar = ({ isMobileMenuOpen, onMobileMenuClose, user }) => {
     const links = [
         { name: 'Home', href: "/", Icon: House },
         { name: 'Our Teams', href: "/teams", Icon: Users },
+        { name: 'SustainX Solutions', href: "/solutions", Icon: Briefcase },
     ];
 
     return (

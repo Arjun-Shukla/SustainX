@@ -3,8 +3,8 @@ import { NavLink } from "react-router-dom";
 
 const hackathons = [
     { name: "HackTU 8.0", lastDate: "18 Jan 2027", link: "https://hacktu-8.devfolio.co/overview" },
-    { name: "Hacksprint 3.0", lastDate: "28 Dec 2026", link: "https://hacksprint-3.devfolio.co/overview" },
-    { name: "Winter of Code 6.0", lastDate: "31 Dec 2026", link: "https://woc6.devfolio.co/overview" },
+    { name: "HackJNU5.0", lastDate: "19 Jan 2027", link: "https://hackjnu5.devfolio.co/schedule" },
+    { name: "Flat Hack", lastDate: "25 Jan 2027", link: "https://flat-hack.devfolio.co/" },
     { name: "404 Not Found:Hackathon edition", lastDate: "30 Jan 27", link: "https://unstop.com/hackathons/404-not-foundhackathon-edition-404-afterhours-1828118" },
     { name: "IRYS Presents Prove & Build", lastDate: "01 Jan 2027", link: "https://hack2skill.com/event/irys_hackathon/?utm_source=hack2skill&utm_medium=homepage" },
     { name: "CodeBuild 2.0", lastDate: "04 Jan 2027", link: "https://unstop.com/hackathons/codebuild-20-cobuild-1772164" },
